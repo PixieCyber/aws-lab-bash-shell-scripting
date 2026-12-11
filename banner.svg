@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="AWS Lab - Bash Shell Scripting">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <g opacity="0.18" fill="#C4B5FD" font-family="monospace" font-size="16">
+    <text x="760" y="60">$ touch gabrielly1</text>
+    <text x="800" y="95">$ touch gabrielly2</text>
+    <text x="840" y="130">$ touch gabrielly3</text>
+    <text x="880" y="165">$ ls -lv arquivos</text>
+  </g>
+  <text x="60" y="110" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Bash Shell Scripting</text>
+  <text x="60" y="155" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="24">Challenge Lab &#183; Amazon EC2 &#183; Amazon Linux</text>
+  <rect x="60" y="178" width="220" height="5" rx="2.5" fill="url(#line)"/>
+  <text x="60" y="222" fill="#8B5CF6" font-family="monospace" font-size="18">$ ./criar_arquivos.sh</text>
+</svg>
