@@ -1,0 +1,10 @@
+# Chaves de acesso: NUNCA versionar
+*.pem
+*.ppk
+
+# Arquivos gerados pelo script durante os testes
+arquivos/
+
+# Sistema
+.DS_Store
+Thumbs.db
